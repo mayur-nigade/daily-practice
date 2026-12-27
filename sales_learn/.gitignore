@@ -1,0 +1,7 @@
+target/
+logs/
+.venv/
+prod-state/
+profiles.yml
+!ci/profiles.yml
+*.p8

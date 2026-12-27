@@ -1,0 +1,14 @@
+name: sales_learn
+version: "1.0"
+profile: trade_learn
+model-paths: ["models"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+test-paths: ["tests"]
+
+models:
+  sales_learn:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
