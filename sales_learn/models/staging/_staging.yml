@@ -1,0 +1,7 @@
+sources:
+  - name: raw
+    database: LEARN
+    schema: RAW
+    tables:
+      - name: sales_order
+      - name: customer
